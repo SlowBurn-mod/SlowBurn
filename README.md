@@ -24,13 +24,13 @@ This repository holds the description and the release archives only. The mod con
 
 ## Installation
 
-1. Download the archive and unpack it.
+1. Download the ZIP of the newest version from [Releases](https://github.com/SlowBurn-mod/SlowBurn/releases).
 2. Open the game folder. In Steam: right click the game > Manage > Browse local files.
-3. Copy the folder `SlowBurn` into the folder `Mods`. The file must end up here: `7 Days To Die/Mods/SlowBurn/ModInfo.xml`
+3. Unpack the ZIP into the game folder. The file must end up here: `7 Days To Die/Mods/SlowBurn/ModInfo.xml` (The ZIP from Nexus Mods has no `Mods` folder inside: copy its folder `SlowBurn` into `Mods`.)
 4. Leave the folder `0_TFP_Harmony` in `Mods`. It belongs to the game, and the mod needs it.
 5. Start the game without Easy Anti-Cheat. The main menu shows a small Slow Burn logo with the version.
 
-**Updating:** back up your save first, delete the old `SlowBurn` folder and copy the new one. Do not remove the mod from a running world and never go back to an older version.
+**Updating:** back up your save first, delete the old folder `Mods/SlowBurn` and unpack the new version. Do not remove the mod from a running world and never go back to an older version.
 
 ## Permissions
 
