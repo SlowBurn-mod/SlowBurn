@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Servers>
+	<ServerGroup Name="Slow Burn" Logo="" Description="A long, hard survival overhaul for 7 Days to Die">
+		<Server Name="Slow Burn" Logo="">
+			<Version>Latest</Version>
+			<DownloadMode>Release</DownloadMode>
+			<Downloads>
+				<Download>https://github.com/SlowBurn-mod/SlowBurn/releases</Download>
+				<AltDownload/>
+			</Downloads>
+			<WebSite>https://www.nexusmods.com/7daystodie/mods/14838</WebSite>
+			<ReleaseNotes>https://github.com/SlowBurn-mod/SlowBurn/blob/main/CHANGELOG.md</ReleaseNotes>
+			<Author>DHON</Author>
+			<Discord>https://discord.gg/ptgsyndfgj</Discord>
+			<Description>
+A long, hard survival overhaul for 7 Days to Die 3.4 and 3.5, solo or in co-op. English and Russian. Early version, under active development.
+
+Food rots, crops need water and the right climate, your body gets tired, cold and ill, and skills grow only by use. Later the power and the water go off, and you can bring them back: repair the grid, put a wreck back on the road, answer the radio.
+
+BEFORE YOU START
+- Easy Anti-Cheat must be off: the mod contains code.
+- In multiplayer the server and every player need the same version.
+- Start a new world.
+- Back up your save before every update. Never open a world with an older version than the one it was last played with.
+- Windows only so far. Linux and Mac are untested.
+- Do not combine it with other overhauls.
+			</Description>
+		</Server>
+	</ServerGroup>
+</Servers>
