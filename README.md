@@ -12,6 +12,7 @@ This repository holds the description and the release archives only. The mod con
 
 - Nexus Mods (full description, pictures, changelogs): https://www.nexusmods.com/7daystodie/mods/14838
 - Discord (questions, bug reports, guide, news): https://discord.gg/ptgsyndfgj
+- [All changes, version by version](CHANGELOG.md)
 
 ## Requirements
 
