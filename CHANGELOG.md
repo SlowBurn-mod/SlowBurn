@@ -2,6 +2,29 @@
 
 Newest version first. The server and every player need the same version.
 
+## 0.1.21
+
+### New
+
+- Brick walls: a step between cobblestone and concrete, stronger than cobblestone. Build them from the free brick plan or upgrade cobblestone blocks with 10 fired bricks. Cobblestone is now upgraded to brick first, then to concrete; the concrete plan still builds concrete directly.
+- Tar protects wooden roofs: hold it and use it on a roof from outside. One tar covers up to 9 blocks for good, and wind, rain and hail no longer damage them. A tarred roof catches fire from flames beside it more easily.
+- Tar also goes on wooden spikes, under a roof too: up to 9 at once, and each victim wears them down half as much. Tarred spikes can burn, bare ones cannot.
+- Tiredness is shown on the screen beside food and water, from 0 to 100%. It changes colour with every stage. You can switch it off in the settings; the number is also in the character window.
+- Climbing: jump at a wall or fence and keep Jump and Forward held to pull yourself up and over. You reach an edge 2.25 m above the ground, 3.1 m at Nimble 10. It takes stamina, and you cannot climb overloaded or with a broken arm or leg. The world setting "Climbing over walls" turns it off.
+- A page "Building" in the Handbook: the strength of walls, what an upgrade takes, and how to look after a roof.
+
+### Changed
+
+- Brick buildings in the world are tougher too, and brick walls are repaired with bricks.
+- An unfinished furnace or machine lists every stage that is missing with its materials, not only the next one.
+- You can sit down and rest at any time when it is safe, not only when you are tired, and you stay seated until you get up yourself.
+
+### Fixed
+
+- After some jumps (onto a ladder, or under a low ceiling) a player could look to others as if he were falling or swimming while he stood on the ground.
+- An unfinished foundry or glass furnace shows what it still needs.
+- Bags of fertilizer, flour, cattle feed, sand and concrete hold what is written on them, no longer gas cans, food and tools.
+
 ## 0.1.20
 
 ### New
