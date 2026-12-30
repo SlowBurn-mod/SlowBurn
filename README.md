@@ -16,7 +16,7 @@ This repository holds the description and the release archives only. The mod con
 
 ## Requirements
 
-- 7 Days to Die 3.4 or 3.5 on Windows. Linux and Mac are untested.
+- 7 Days to Die 3.4 or 3.5 on Windows.
 - Easy Anti-Cheat must be off: the mod contains code.
 - In multiplayer the server and every player need the same version of the mod.
 - A new world is strongly recommended.
